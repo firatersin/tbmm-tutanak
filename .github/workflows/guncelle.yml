@@ -2,9 +2,8 @@ name: Tutanakları güncelle ve yayınla
 
 on:
   schedule:
-    # Türkiye saatiyle 09:00 ve 21:00 (UTC+3)
-    - cron: "0 6 * * *"
-    - cron: "0 18 * * *"
+    # Türkiye saatiyle 09:07'den 00:07'ye kadar saat başı (UTC+3): yeni tutanak en geç bir saat içinde gelir
+    - cron: "7 6-21 * * *"
   workflow_dispatch:
     inputs:
       donem:

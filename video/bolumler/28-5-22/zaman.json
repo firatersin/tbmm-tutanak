@@ -1,0 +1,115 @@
+{
+ "parcalar": [
+  {
+   "bas": 0,
+   "sure": 2.3,
+   "metin": "Perşembe günü Meclis’te neler oldu?",
+   "sahne": 0
+  },
+  {
+   "bas": 2.45,
+   "sure": 1.1,
+   "metin": "Kısaca anlatalım.",
+   "sahne": 0
+  },
+  {
+   "bas": 4.7,
+   "sure": 2.85,
+   "metin": "Genel Kurul, saat ikiyi bir geçe açıldı.",
+   "sahne": 1
+  },
+  {
+   "bas": 7.75,
+   "sure": 3.9,
+   "metin": "İlk sözler; Yozgat, İstanbul ve Erzurum içindi.",
+   "sahne": 1
+  },
+  {
+   "bas": 15.45,
+   "sure": 2.7,
+   "metin": "Ardından, 46 milletvekili söz aldı:",
+   "sahne": 2
+  },
+  {
+   "bas": 20.15,
+   "sure": 6.55,
+   "metin": "fon mağdurları, Eskişehir’deki helikopter kazası, elektrik kesintileri, esnaf ve emekliler.",
+   "sahne": 2
+  },
+  {
+   "bas": 29.3,
+   "sure": 2.6,
+   "metin": "Üç parti, Meclis araştırması istedi.",
+   "sahne": 3
+  },
+  {
+   "bas": 32.25,
+   "sure": 2,
+   "metin": "Yeni Yol’un önerisi reddedildi.",
+   "sahne": 3
+  },
+  {
+   "bas": 34.6,
+   "sure": 2.1,
+   "metin": "İYİ Parti’nin önerisi de reddedildi.",
+   "sahne": 3
+  },
+  {
+   "bas": 38,
+   "sure": 3.8,
+   "metin": "Sıra CHP’nin önerisine geldiğinde, yoklama istendi.",
+   "sahne": 4
+  },
+  {
+   "bas": 42.1,
+   "sure": 4.3,
+   "metin": "Yeter sayı bulunamadı; Genel Kurul, yediye on bir kala kapandı.",
+   "sahne": 4
+  },
+  {
+   "bas": 47.3,
+   "sure": 2.4,
+   "metin": "Meclis, salı günü yeniden toplanıyor.",
+   "sahne": 5
+  },
+  {
+   "bas": 50,
+   "sure": 2.5,
+   "metin": "Gündemde, 2027 bütçesi var.",
+   "sahne": 5
+  }
+ ],
+ "sahneler": [
+  {
+   "bas": 0,
+   "son": 4.7
+  },
+  {
+   "bas": 4.7,
+   "son": 15.45
+  },
+  {
+   "bas": 15.45,
+   "son": 29.3
+  },
+  {
+   "bas": 29.3,
+   "son": 38
+  },
+  {
+   "bas": 38,
+   "son": 47.3
+  },
+  {
+   "bas": 47.3,
+   "son": 59.88
+  }
+ ],
+ "cta": {
+  "bas": 53.2,
+  "sure": 4.08,
+  "son": 57.28
+ },
+ "toplam": 59.88,
+ "ses": "/video/bolumler/28-5-22/karisim.mp4"
+}

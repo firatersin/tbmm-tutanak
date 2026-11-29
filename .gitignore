@@ -22,3 +22,13 @@ service-account*.json
 serviceAccount*.json
 credentials*.json
 *.log
+
+# Özet videosu çıktıları (MP4 ve inceleme kareleri)
+video/cikti/
+video/node_modules/
+video/bolumler/*/ses/
+video/bolumler/*/*.mp4
+video/bolumler/*/*.wav
+video/ses/*
+video/muzik/*.mp3
+video/ayarlar.json

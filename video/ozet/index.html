@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Özet videosu önizleme</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #E9E4DA; font: 16px system-ui, sans-serif; }
+  .sahne { position: relative; height: min(92vh, 1920px); aspect-ratio: 9 / 16; box-shadow: 0 20px 60px rgba(0,0,0,.18); border-radius: 12px; overflow: hidden; }
+  canvas { width: 100%; height: 100%; display: block; }
+  button { position: absolute; inset: auto 0 24px; margin: auto; width: max-content; padding: 12px 22px; border: 0; border-radius: 999px; background: #1E5260; color: #FAF8F4; font: 600 16px system-ui; cursor: pointer; }
+  button[hidden] { display: none; }
+</style>
+</head>
+<body>
+<div class="sahne"><canvas id="tuval" width="1080" height="1920"></canvas><button id="oynat">Sesli oynat</button></div>
+<audio id="ses" preload="auto"></audio>
+<script type="module">
+  import { kare, disaAktar, yaziTipleriniYukle } from './motor.js';
+  const p = new URLSearchParams(location.search);
+  // ?anahtar=28-5-22 → video/bolumler/<anahtar>/bolum.json + zaman.json (genel şablon); ?bolum=… → elle yazılmış bölüm dosyası
+  let bolum;
+  if (p.get('anahtar')) {
+    const { bolumKur } = await import('./sablon.js');
+    const kok = `/video/bolumler/${p.get('anahtar')}/`, al = async f => (await fetch(kok + f + '?v=' + Date.now())).json();
+    bolum = bolumKur(await al('bolum.json'), await al('zaman.json'));
+  } else bolum = (await import(`./bolum-${p.get('bolum') || '2026-11-26'}.js`)).default;
+  const c = document.getElementById('tuval').getContext('2d');
+  await yaziTipleriniYukle();
+  kare(c, bolum, Number(p.get('t') || 0));
+  // Dışa aktarma betiği (video/disa-aktar.js) bu işlevleri kullanır
+  window.ozet = {
+    hazir: true, sure: bolum.sure,
+    kare: t => { kare(c, bolum, t); return c.canvas.toDataURL('image/png'); },
+    disaAktar: async () => { window.ozet.mp4 = await disaAktar(c, bolum, k => { window.ozet.ilerleme = k; }); return window.ozet.mp4.length; },
+    parca: (bas, uzunluk) => { const u = window.ozet.mp4.subarray(bas, bas + uzunluk); let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); },
+  };
+  // Önizleme: ses çalarken kareyi sesin konumundan çiz
+  const ses = document.getElementById('ses'), dugme = document.getElementById('oynat');
+  ses.src = bolum.ses;
+  dugme.onclick = () => { ses.currentTime = 0; ses.play(); dugme.hidden = true; };
+  ses.onended = () => { dugme.hidden = false; dugme.textContent = 'Tekrar oynat'; };
+  const dongu = () => { if (!ses.paused) kare(c, bolum, Math.min(bolum.sure, ses.currentTime)); requestAnimationFrame(dongu); };
+  dongu();
+</script>
+</body>
+</html>
