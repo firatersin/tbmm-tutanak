@@ -215,7 +215,7 @@ ve kanal profil metinleri ("Kanal açıklamaları · Meclis Ne Yapıyor" Doc'u).
 | Seslendirme metni | tüm parçalar + takip çağrısı |
 | ElevenLabs | bölümün flow bağlantısı |
 | YouTube başlığı | `<manşet> \| <gün ay yıl> · <n>. Birleşim`, ≤ 100 karakter |
-| YouTube açıklaması | manşet cümlesi, 1 cümle giriş, 4–6 madde, kaynak satırı, site bağlantısı, 3–5 hashtag |
+| YouTube açıklaması | manşet cümlesi, 1 cümle giriş, 4–6 madde, kaynak satırı, 3–5 hashtag |
 | Instagram açıklaması | 1. satır manşet, 2. satır tarih · birleşim; sonra 3–4 cümlelik özet, kaynak, 5–7 hashtag; emoji yok |
 | TikTok açıklaması | 1. satır manşet, 2. satır tarih · birleşim; sonra 2–3 kısa cümle, en önemli olgu başta, 4–6 hashtag; emoji yok |
 | YouTube etiketleri | virgülle ayrılmış YouTube etiketleri |
@@ -232,7 +232,7 @@ söylediği il ve partisiyle yazılır). ≤ 65 karakter, cümle düzeninde, yor
 da kişiyi hedef alan alıntı seçilmez; alıntı seçiliyorsa günden güne farklı partilerden gelmesine dikkat edilir.
 Manşet de bir iddiadır: `kaynaklar.json`'da `manset` kaydıyla doğrulanır.
 
-**Sosyal metin kuralları:** "tarafsız", "taraf tutmadan" gibi kendini anlatan ifadeler yazılmaz; başlıkta yorum ve tıklama tuzağı yok; en önemli olgu başta ("yeter sayı bulunamadı",
+**Sosyal metin kuralları:** Açıklamalara GitHub ya da site bağlantısı (github.io dahil) **konmaz**; kaynak satırı yalnızca tutanağın adını verir. "tarafsız", "taraf tutmadan" gibi kendini anlatan ifadeler yazılmaz; başlıkta yorum ve tıklama tuzağı yok; en önemli olgu başta ("yeter sayı bulunamadı",
 "X kanun teklifi kabul edildi"). Açıklamada partiler eşit, kaynak satırı zorunlu. Hashtag'ler: `#TBMM #Meclis
 #GenelKurul #MeclisNeYapıyor` + konuya özgü 1–3 tane.
 
