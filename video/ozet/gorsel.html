@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Kapak ve logo</title>
+<link rel="icon" href="data:,">
+<style>body{margin:0;background:#E9E4DA}canvas{max-width:100%;height:auto;display:block}</style>
+</head>
+<body>
+<canvas id="tuval"></canvas>
+<script type="module">
+  // ?tur=kapak&anahtar=28-5-22 · ?tur=logo-yatay · ?tur=logo-kare (&saydam=1: şeffaf zemin)
+  import { R, SERIF, SANS, yazi, olc, sar, kutu, rastgele, yaziTipleriniYukle } from './motor.js';
+  const p = new URLSearchParams(location.search), tur = p.get('tur') || 'kapak', saydam = p.get('saydam') === '1';
+  const tuval = document.getElementById('tuval'), c = tuval.getContext('2d');
+  await yaziTipleriniYukle();
+
+  const RENK = { 'AK Parti': '#F39200', 'Yeni Parti': '#C8102E', 'DEM Parti': '#7B2D8E', 'MHP': '#A3161A', 'CHP': '#E30A17',
+    'İYİ Parti': '#1FA3DC', 'Yeni Yol': '#1F5FA8', 'Diğer': '#8A8578' };
+
+  /** Kanal işareti: Genel Kurul yayları ve kürsü */
+  function isaret(cx, cy, r, kalin = 1) {
+    c.save(); c.lineCap = 'round';
+    [1, .78, .56, .34].forEach((k, i) => {
+      c.beginPath(); c.arc(cx, cy, r * k, Math.PI, 2 * Math.PI);
+      c.strokeStyle = i === 3 ? R.vurgu : (i === 2 ? R.cizgiG : '#D9D1C3'); c.lineWidth = (i === 3 ? 7 : 5) * kalin * r / 300; c.stroke();
+    });
+    kutu(c, cx - r * .09, cy - r * .13, r * .18, r * .13, 4 * r / 300, R.vurgu);
+    c.restore();
+  }
+  function wordmark(x, y, boyut, hiza = 'left') {
+    const g1 = olc(c, 'Meclis ', { aile: SERIF, boyut, agirlik: 600 }), g2 = olc(c, 'Ne Yapıyor', { aile: SERIF, boyut, italik: true });
+    const x0 = hiza === 'center' ? x - (g1 + g2) / 2 : x;
+    yazi(c, 'Meclis', x0, y, { aile: SERIF, boyut, agirlik: 600 });
+    yazi(c, 'Ne Yapıyor', x0 + g1, y, { aile: SERIF, boyut, italik: true, renk: R.murekkep3 });
+    return g1 + g2;
+  }
+  /** Yarım daire sandalyeler; bosOran kadarı boş halka */
+  function sandalyeler(cx, cy, dis, ic, dagilim, bosOran) {
+    const toplam = dagilim.reduce((a, x) => a + x[1], 0), sira = 10;
+    const yr = [...Array(sira)].map((_, i) => ic + i * (dis - ic) / (sira - 1)), tY = yr.reduce((a, b) => a + b, 0);
+    const adet = yr.map(r => Math.round(toplam * r / tY)); adet[sira - 1] += toplam - adet.reduce((a, b) => a + b, 0);
+    const s = []; yr.forEach((r, i) => { for (let j = 0; j < adet[i]; j++) s.push({ r, a: Math.PI - Math.PI * j / (adet[i] - 1) }); });
+    s.sort((a, b) => b.a - a.a || a.r - b.r);
+    let k = 0; const nokta = (dis - ic) / (sira - 1) * .36;
+    for (const [pp, n] of dagilim) for (let j = 0; j < n; j++, k++) {
+      const x = cx + Math.cos(s[k].a) * s[k].r, y = cy - Math.sin(s[k].a) * s[k].r;
+      c.beginPath(); c.arc(x, y, nokta, 0, Math.PI * 2);
+      if (rastgele(k) < bosOran) { c.fillStyle = R.kagit; c.fill(); c.strokeStyle = R.cizgiG; c.lineWidth = 2; c.stroke(); }
+      else if (pp === 'Yeni Parti') { c.strokeStyle = RENK[pp]; c.lineWidth = 3.5; c.stroke(); }
+      else { c.fillStyle = RENK[pp] || RENK['Diğer']; c.fill(); }
+    }
+  }
+
+  async function kapak(anahtar) {
+    const b = await (await fetch(`/video/bolumler/${anahtar}/bolum.json?v=${Date.now()}`)).json();
+    const k = b.kapak;
+    tuval.width = 1280; tuval.height = 720;
+    c.fillStyle = R.kagit; c.fillRect(0, 0, 1280, 720);
+    // Sağ: günün görseli
+    if (k.gorsel === 'yoklama') {
+      const grup = [...b.sandalye_dagilimi].sort((a, bb) => bb[1] - a[1]);
+      const ana = grup.slice(0, 7), diger = grup.slice(7).reduce((a, x) => a + x[1], 0);
+      sandalyeler(1010, 540, 250, 95, diger ? [...ana, ['Diğer', diger]] : ana, .74);
+      yazi(c, 'YETER SAYI YOK', 1010, 600, { boyut: 30, agirlik: 700, aralik: 4, renk: R.ret, hiza: 'center' });
+    } else isaret(1010, 540, 250, 1.4);
+    // Sol: başlık
+    kutu(c, 64, 72, 44, 6, 3, R.vurgu);
+    yazi(c, k.ust.toLocaleUpperCase('tr'), 124, 82, { boyut: 26, agirlik: 700, aralik: 4, renk: R.vurgu });
+    const satirlar = sar(c, k.baslik, 660, { aile: SERIF, boyut: 92, agirlik: 600 });
+    const boyut = satirlar.length > 3 ? 76 : 92;
+    sar(c, k.baslik, 660, { aile: SERIF, boyut, agirlik: 600 }).slice(0, 4)
+      .forEach((s, i) => yazi(c, s, 64, 200 + i * boyut * 1.06, { aile: SERIF, boyut, agirlik: 600, aralik: -1.5 }));
+    if (k.alt) sar(c, k.alt, 640, { boyut: 34, agirlik: 500 }).slice(0, 2)
+      .forEach((s, i) => yazi(c, s, 64, 560 + i * 44, { boyut: 34, agirlik: 500, renk: R.murekkep2 }));
+    // Alt bant: kanal adı ve birleşim
+    c.fillStyle = R.murekkep; c.fillRect(0, 648, 1280, 72);
+    const g1 = olc(c, 'Meclis ', { aile: SERIF, boyut: 38, agirlik: 600 });
+    yazi(c, 'Meclis', 64, 697, { aile: SERIF, boyut: 38, agirlik: 600, renk: R.kagit });
+    yazi(c, 'Ne Yapıyor', 64 + g1, 697, { aile: SERIF, boyut: 38, italik: true, renk: '#C9C0B0' });
+    yazi(c, `${b.birlesim}. Birleşim · TBMM Genel Kurulu`, 1216, 694, { boyut: 26, agirlik: 500, renk: '#C9C0B0', hiza: 'right' });
+  }
+
+  function logoYatay() {
+    tuval.width = 2400; tuval.height = 800;
+    if (!saydam) { c.fillStyle = R.kagit; c.fillRect(0, 0, 2400, 800); }
+    isaret(400, 560, 300, 1.6);
+    // Yazı, işaretin sağında kalan alana (2400 - 790 - 110 px) sığacak en büyük boyutta
+    let boyut = 220;
+    while (olc(c, 'Meclis ', { aile: SERIF, boyut, agirlik: 600 }) + olc(c, 'Ne Yapıyor', { aile: SERIF, boyut, italik: true }) > 1500) boyut -= 4;
+    wordmark(790, 470, boyut);
+    yazi(c, 'Meclis’te olanlar, her gün güncel.', 800, 590, { boyut: 64, renk: R.murekkep2 });
+  }
+  function logoKare() {
+    tuval.width = 1080; tuval.height = 1080;
+    if (!saydam) { c.fillStyle = R.kagit; c.fillRect(0, 0, 1080, 1080); }
+    isaret(540, 600, 380, 2.2);
+    wordmark(540, 820, 108, 'center');
+  }
+
+  if (tur === 'kapak') await kapak(p.get('anahtar'));
+  else if (tur === 'logo-yatay') logoYatay();
+  else logoKare();
+  window.gorselHazir = tuval.toDataURL('image/png');
+</script>
+</body>
+</html>

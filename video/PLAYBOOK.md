@@ -8,7 +8,7 @@ içindir: **adımlar buradaki sırayla, kurallar buradaki gibi uygulanır.**
 
 ## 1. Kanal kimliği ve editoryal ilkeler
 
-**Kanal:** Meclis Ne Yapıyor — "Meclis'te bugün ne oldu? Taraf tutmadan, kaynağıyla, sade bir dille."
+**Kanal:** Meclis Ne Yapıyor — "Meclis'te olanlar, her gün güncel." (kapanış yazısı)
 
 1. **Kaynak dışında bilgi yok.** Her cümle `olgular.json` içindeki tutanak özetine, tutanak metnine, üye listesine
    ya da açık oylama sonuçlarına dayanır. Sayı, isim, parti, saat uydurulmaz; emin olunmayan şey yazılmaz.
@@ -72,12 +72,13 @@ grup başkanvekillerinin değindiği konular önceliklidir. Özet cümlesi ≤ 5
   "Meclis'te olup biteni kaçırmamak için bizi takip etmeyi unutmayın."
 
 ### Okuma süresi (`sonra`)
-Her seslendirme parçasından sonra bırakılacak sessizlik (sn). Verilmezse sahne içinde 0,3, sahne sonunda 0,75.
-- Gündem dışı kartlarından sonra: konuşmacı başına ~1,2 sn (3 kişi → 3,6–3,8)
-- Parti dağılımından sonra: 1,8–2,0
-- Konu kartlarından sonra: 2,4–2,6
-- Mühürlü sahnenin son cümlesinden sonra: **en az 1,3** (mühür okunmadan kartlar çıkmasın)
-- Açık oylama sahnesinden sonra: 2,0
+Her seslendirme parçasından sonra bırakılacak sessizlik (sn). Verilmezse sahne içinde 0,25, sahne sonunda 0,5.
+Video durmuş gibi hissettirmemeli; bunlar üst sınırdır:
+- Gündem dışı kartlarından sonra: konuşmacı başına ~0,8 sn (3 kişi → 2,5)
+- Parti dağılımından sonra: 1,2–1,3
+- Konu kartlarından sonra: 1,6–1,7
+- Mühürlü sahnenin son cümlesinden sonra: **en az 1,0** (mühür okunmadan kartlar çıkmasın)
+- Açık oylama sahnesinden sonra: 1,3
 
 ## 4. `bolum.json` şeması
 
@@ -105,6 +106,8 @@ Her seslendirme parçasından sonra bırakılacak sessizlik (sn). Verilmezse sah
     { "tip": "siradaki", "gun": 1, "ay": "Aralık", "gun_adi": "Salı", "saat": "15.00",
       "gundem": "2027 bütçesi", "gundem_tetik": "Gündemde", "ses": […] }
   ],
+  "kapak": { "ust": "26 Kasım 2026 · Perşembe", "baslik": "Yoklamada yeter sayı bulunamadı",
+             "alt": "46 milletvekili söz aldı, iki araştırma önerisi reddedildi", "gorsel": "yoklama" },
   "sosyal": { "youtube_baslik": "…", "youtube_aciklama": "…", "instagram_aciklama": "…", "etiketler": "…" }
 }
 ```
@@ -113,6 +116,9 @@ Her seslendirme parçasından sonra bırakılacak sessizlik (sn). Verilmezse sah
   sonu kullanılır ("…reddedildi"). Tetik metinde yoksa öğe sahnenin başına göre varsayılan bir anda belirir.
 - Kart metinleri (`madde`, `ozet`, `konu`) ekrana sığacak kısalıkta: madde ≤ 50, özet ≤ 52, öneri konusu ≤ 45 karakter.
 - `dagilim` ve `sandalye_dagilimi` 8'den fazla partiyse şablon küçükleri "Diğer"de toplar.
+- **`kapak`** (YouTube kapağı, 1280×720): `baslik` günün en önemli olgusu, en çok ~32 karakter, büyük harfle değil
+  cümle düzeninde ("Yoklamada yeter sayı bulunamadı", "Mekke Anlaşması kabul edildi"); `alt` tek cümle ek bilgi;
+  `gorsel`: `yoklama` (yeter sayı yoksa boşalan sandalyeler) ya da `isaret` (kanal işareti). Yorum yok.
 
 ## 5. Seslendirme (ElevenLabs)
 
@@ -144,7 +150,7 @@ Depo kökünde (`tbmm-tutanak/`), Node için `NODE_PATH` puppeteer-core ve mp4-m
    2. `olgular.json`'u oku; tutanak özetinden kararları çıkar; bu kılavuza göre `bolum.json`'u yaz.
    3. Seslendirmeyi üret ve indir (bölüm 5).
    4. Yerel sunucu: `python -m http.server 8765 --bind 127.0.0.1` (arka planda).
-   5. `node video/hazirla.js <anahtar>` → `video/bolumler/<anahtar>/<anahtar>.mp4`
+   5. `node video/hazirla.js <anahtar>` → `video/bolumler/<anahtar>/<anahtar>.mp4`, `kapak.png`, `aciklamalar.txt`
    6. **Kalite kontrolü** (bölüm 8).
    7. Drive'a yükle, Sheet'e satır ekle (bölüm 9), `durum.json` yaz, bildir.
 
@@ -159,6 +165,10 @@ Depo kökünde (`tbmm-tutanak/`), Node için `NODE_PATH` puppeteer-core ve mp4-m
 ## 9. Teslim
 
 `video/ayarlar.json`: Drive klasörü ve Sheet kimlikleri.
+
+**Drive düzeni:** `Meclis Ne Yapıyor/Videolar/<tarih_iso> · <birleşim>. Birleşim/` klasörü her bölüm için açılır;
+içine video (`… · Meclis Ne Yapıyor.mp4`), `YouTube kapağı · <tarih>.png` ve `Açıklamalar · <tarih>` (aciklamalar.txt,
+Google Doc'a dönüşür) yüklenir. Logolar `Meclis Ne Yapıyor/Marka/` klasöründedir.
 
 **Sheet sütunları** (`Bölümler` sekmesi, her bölüm bir satır):
 
@@ -178,8 +188,9 @@ Depo kökünde (`tbmm-tutanak/`), Node için `NODE_PATH` puppeteer-core ve mp4-m
 | TBMM kaynağı | tutanak bağlantısı |
 | Notlar | eşleşmeyen kişiler, ham/tam durumu, kalite kontrol notları |
 | Üretildi | ISO tarih-saat |
+| Klasör (video, kapak, açıklamalar) | bölüm klasörünün Drive bağlantısı |
 
-**Sosyal metin kuralları:** başlıkta yorum ve tıklama tuzağı yok; en önemli olgu başta ("yeter sayı bulunamadı",
+**Sosyal metin kuralları:** "tarafsız", "taraf tutmadan" gibi kendini anlatan ifadeler yazılmaz; başlıkta yorum ve tıklama tuzağı yok; en önemli olgu başta ("yeter sayı bulunamadı",
 "X kanun teklifi kabul edildi"). Açıklamada partiler eşit, kaynak satırı zorunlu. Hashtag'ler: `#TBMM #Meclis
 #GenelKurul #MeclisNeYapıyor` + konuya özgü 1–3 tane.
 

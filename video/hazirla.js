@@ -16,7 +16,7 @@ const DIZIN = path.join(__dirname, 'bolumler', anahtar);
 const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const TAKIP = path.join(__dirname, 'ses', 'takip-cagrisi.mp3');
 // Boşluk kuralları (saniye): parça sonrası `sonra` verilmemişse
-const ARA = { sahne_ici: 0.3, sahne_sonu: 0.75, takip_oncesi: 0.7, kapanis_sonrasi: 2.6 };
+const ARA = { sahne_ici: 0.25, sahne_sonu: 0.5, takip_oncesi: 0.5, kapanis_sonrasi: 2.3 };
 
 (async () => {
   const bolum = JSON.parse(fs.readFileSync(path.join(DIZIN, 'bolum.json'), 'utf8'));
@@ -84,5 +84,12 @@ const ARA = { sahne_ici: 0.3, sahne_sonu: 0.75, takip_oncesi: 0.7, kapanis_sonra
   calistir('disa-aktar.js', anahtar);
   const mp4 = path.join(__dirname, 'cikti', `${anahtar}.mp4`);
   fs.copyFileSync(mp4, path.join(DIZIN, `${anahtar}.mp4`));
+  // YouTube kapağı ve kopyalamaya hazır açıklamalar
+  if (bolum.kapak) calistir('gorseller.js', anahtar);
+  const so = bolum.sosyal || {};
+  fs.writeFileSync(path.join(DIZIN, 'aciklamalar.txt'), [
+    'YOUTUBE BAŞLIĞI', so.youtube_baslik || '', '', 'YOUTUBE AÇIKLAMASI', so.youtube_aciklama || '', '',
+    'YOUTUBE ETİKETLERİ', so.etiketler || '', '', 'INSTAGRAM AÇIKLAMASI', so.instagram_aciklama || '', ''].join('
+'));
   console.log(`Hazır: ${path.join(DIZIN, `${anahtar}.mp4`)} (müzik: ${path.basename(muzik)})`);
 })().catch(e => { console.error('HATA:', e.message); process.exit(1); });

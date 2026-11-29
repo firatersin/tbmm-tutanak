@@ -3,13 +3,84 @@
  "tarih_iso": "2026-11-26",
  "birlesim": 22,
  "durum": "Ham",
- "sandalye_dagilimi": [["AK Parti", 283], ["Yeni Parti", 90], ["DEM Parti", 56], ["MHP", 46], ["CHP", 45], ["İYİ Parti", 26], ["Yeni Yol", 20], ["Bağımsız", 12], ["HÜDA PAR", 4], ["TİP", 3], ["YRP", 3], ["DBP", 2], ["EMEP", 2], ["DP", 1], ["DSP", 1], ["Saadet", 1]],
+ "sandalye_dagilimi": [
+  [
+   "AK Parti",
+   283
+  ],
+  [
+   "Yeni Parti",
+   90
+  ],
+  [
+   "DEM Parti",
+   56
+  ],
+  [
+   "MHP",
+   46
+  ],
+  [
+   "CHP",
+   45
+  ],
+  [
+   "İYİ Parti",
+   26
+  ],
+  [
+   "Yeni Yol",
+   20
+  ],
+  [
+   "Bağımsız",
+   12
+  ],
+  [
+   "HÜDA PAR",
+   4
+  ],
+  [
+   "TİP",
+   3
+  ],
+  [
+   "YRP",
+   3
+  ],
+  [
+   "DBP",
+   2
+  ],
+  [
+   "EMEP",
+   2
+  ],
+  [
+   "DP",
+   1
+  ],
+  [
+   "DSP",
+   1
+  ],
+  [
+   "Saadet",
+   1
+  ]
+ ],
  "sahneler": [
   {
    "tip": "acilis",
    "ses": [
-    {"metin": "Perşembe günü Meclis’te neler oldu?", "sonra": 0.15},
-    {"metin": "Kısaca anlatalım.", "sonra": 1.15}
+    {
+     "metin": "Perşembe günü Meclis’te neler oldu?",
+     "sonra": 0.15
+    },
+    {
+     "metin": "Kısaca anlatalım.",
+     "sonra": 0.75
+    }
    ]
   },
   {
@@ -17,47 +88,172 @@
    "acilis_saati": "14.01",
    "oturum": 4,
    "konusmacilar": [
-    {"il": "Yozgat", "ad": "İbrahim Ethem Sedef", "parti": "MHP", "tetik": "Yozgat",
-     "madde": ["Göçü durdurmak için sanayi ve istihdam yatırımı", "Çevre yolu ve şehir merkezindeki otopark sorunu"]},
-    {"il": "İstanbul", "ad": "Cengiz Çiçek", "parti": "DEM Parti", "tetik": "İstanbul",
-     "madde": ["İşaret dili tercümanı yalnızca 2 hastanede var", "İşaret dilinin ana dil olarak tanınması talebi"]},
-    {"il": "Erzurum", "ad": "Mehmet Emin Öz", "parti": "AK Parti", "tetik": "Erzurum",
-     "madde": ["2003’ten bu yana DSİ yatırımı yaklaşık 103 milyar TL", "Söylemez Barajı ile 350 bin dekar sulama hedefi"]}
+    {
+     "il": "Yozgat",
+     "ad": "İbrahim Ethem Sedef",
+     "parti": "MHP",
+     "tetik": "Yozgat",
+     "madde": [
+      "Göçü durdurmak için sanayi ve istihdam yatırımı",
+      "Çevre yolu ve şehir merkezindeki otopark sorunu"
+     ]
+    },
+    {
+     "il": "İstanbul",
+     "ad": "Cengiz Çiçek",
+     "parti": "DEM Parti",
+     "tetik": "İstanbul",
+     "madde": [
+      "İşaret dili tercümanı yalnızca 2 hastanede var",
+      "İşaret dilinin ana dil olarak tanınması talebi"
+     ]
+    },
+    {
+     "il": "Erzurum",
+     "ad": "Mehmet Emin Öz",
+     "parti": "AK Parti",
+     "tetik": "Erzurum",
+     "madde": [
+      "2003’ten bu yana DSİ yatırımı yaklaşık 103 milyar TL",
+      "Söylemez Barajı ile 350 bin dekar sulama hedefi"
+     ]
+    }
    ],
    "ses": [
-    {"metin": "Genel Kurul, saat ikiyi bir geçe açıldı.", "sonra": 0.2},
-    {"metin": "İlk sözler; Yozgat, İstanbul ve Erzurum içindi.", "sonra": 3.8}
+    {
+     "metin": "Genel Kurul, saat ikiyi bir geçe açıldı.",
+     "sonra": 0.2
+    },
+    {
+     "metin": "İlk sözler; Yozgat, İstanbul ve Erzurum içindi.",
+     "sonra": 2.5
+    }
    ]
   },
   {
    "tip": "soz_alanlar",
    "kisi": 46,
    "aciklama": 49,
-   "dagilim": [["Yeni Parti", 15], ["CHP", 7], ["DEM Parti", 7], ["AK Parti", 4], ["MHP", 4], ["Yeni Yol", 4], ["İYİ Parti", 2], ["DSP", 1], ["YRP", 1], ["HÜDA PAR", 1]],
+   "dagilim": [
+    [
+     "Yeni Parti",
+     15
+    ],
+    [
+     "CHP",
+     7
+    ],
+    [
+     "DEM Parti",
+     7
+    ],
+    [
+     "AK Parti",
+     4
+    ],
+    [
+     "MHP",
+     4
+    ],
+    [
+     "Yeni Yol",
+     4
+    ],
+    [
+     "İYİ Parti",
+     2
+    ],
+    [
+     "DSP",
+     1
+    ],
+    [
+     "YRP",
+     1
+    ],
+    [
+     "HÜDA PAR",
+     1
+    ]
+   ],
    "konular": [
-    {"ad": "Fon mağdurları", "ozet": "Anaparaların ödenip ödenmeyeceği hükûmete soruldu", "ikon": "fon", "tetik": "fon mağdurları"},
-    {"ad": "Eskişehir’de düşen askerî helikopter", "ozet": "Eğitim uçuşunda 5 asker şehit oldu; araştırma istendi", "ikon": "heli", "tetik": "Eskişehir"},
-    {"ad": "Elektrik kesintileri", "ozet": "Hatay ve Artvin’de uzun süren kesintiler anlatıldı", "ikon": "ampul", "tetik": "elektrik"},
-    {"ad": "Esnafın sorunları", "ozet": "Kapanan dükkânlar; zincir marketlere düzenleme talebi", "ikon": "esnaf", "tetik": "esnaf"},
-    {"ad": "Emekliler", "ozet": "Maaşların yetersizliği; kademeli emeklilik çağrısı", "ikon": "emekli", "tetik": "emekliler"}
+    {
+     "ad": "Fon mağdurları",
+     "ozet": "Anaparaların ödenip ödenmeyeceği hükûmete soruldu",
+     "ikon": "fon",
+     "tetik": "fon mağdurları"
+    },
+    {
+     "ad": "Eskişehir’de düşen askerî helikopter",
+     "ozet": "Eğitim uçuşunda 5 asker şehit oldu; araştırma istendi",
+     "ikon": "heli",
+     "tetik": "Eskişehir"
+    },
+    {
+     "ad": "Elektrik kesintileri",
+     "ozet": "Hatay ve Artvin’de uzun süren kesintiler anlatıldı",
+     "ikon": "ampul",
+     "tetik": "elektrik"
+    },
+    {
+     "ad": "Esnafın sorunları",
+     "ozet": "Kapanan dükkânlar; zincir marketlere düzenleme talebi",
+     "ikon": "esnaf",
+     "tetik": "esnaf"
+    },
+    {
+     "ad": "Emekliler",
+     "ozet": "Maaşların yetersizliği; kademeli emeklilik çağrısı",
+     "ikon": "emekli",
+     "tetik": "emekliler"
+    }
    ],
    "ses": [
-    {"metin": "Ardından, 46 milletvekili söz aldı:", "sonra": 2.0},
-    {"metin": "fon mağdurları, Eskişehir’deki helikopter kazası, elektrik kesintileri, esnaf ve emekliler.", "sonra": 2.6}
+    {
+     "metin": "Ardından, 46 milletvekili söz aldı:",
+     "sonra": 1.3
+    },
+    {
+     "metin": "fon mağdurları, Eskişehir’deki helikopter kazası, elektrik kesintileri, esnaf ve emekliler.",
+     "sonra": 1.7
+    }
    ]
   },
   {
    "tip": "oneriler",
    "baslik": "3 parti, 3 araştırma önerisi",
    "oneriler": [
-    {"parti": "Yeni Yol", "konu": "Tera Portföy fon tasfiyelerindeki kayıplar", "sonuc": "ret", "tetik": "Yeni Yol’un önerisi reddedildi"},
-    {"parti": "İYİ Parti", "konu": "TSK’ya ait kara ve hava araçlarındaki kazalar", "sonuc": "ret", "tetik": "önerisi de reddedildi"},
-    {"parti": "CHP", "konu": "Askerî hava aracı kazaları (Eskişehir)", "sonuc": "sirada"}
+    {
+     "parti": "Yeni Yol",
+     "konu": "Tera Portföy fon tasfiyelerindeki kayıplar",
+     "sonuc": "ret",
+     "tetik": "Yeni Yol’un önerisi reddedildi"
+    },
+    {
+     "parti": "İYİ Parti",
+     "konu": "TSK’ya ait kara ve hava araçlarındaki kazalar",
+     "sonuc": "ret",
+     "tetik": "önerisi de reddedildi"
+    },
+    {
+     "parti": "CHP",
+     "konu": "Askerî hava aracı kazaları (Eskişehir)",
+     "sonuc": "sirada"
+    }
    ],
    "ses": [
-    {"metin": "Üç parti, Meclis araştırması istedi.", "sonra": 0.35},
-    {"metin": "Yeni Yol’un önerisi reddedildi.", "sonra": 0.35},
-    {"metin": "İYİ Parti’nin önerisi de reddedildi.", "sonra": 1.3}
+    {
+     "metin": "Üç parti, Meclis araştırması istedi.",
+     "sonra": 0.35
+    },
+    {
+     "metin": "Yeni Yol’un önerisi reddedildi.",
+     "sonra": 0.35
+    },
+    {
+     "metin": "İYİ Parti’nin önerisi de reddedildi.",
+     "sonra": 1.0
+    }
    ]
   },
   {
@@ -65,27 +261,51 @@
    "yeter_sayi_yok": true,
    "saat": "18.49",
    "saat_tetik": "yediye on bir kala",
-   "bant": {"parti": "CHP", "ust": "CHP’NİN ÖNERİSİ OYLANIYOR", "konu": "Askerî hava aracı kazaları araştırması"},
+   "bant": {
+    "parti": "CHP",
+    "ust": "CHP’NİN ÖNERİSİ OYLANIYOR",
+    "konu": "Askerî hava aracı kazaları araştırması"
+   },
    "ses": [
-    {"metin": "Sıra CHP’nin önerisine geldiğinde, yoklama istendi.", "sonra": 0.3},
-    {"metin": "Yeter sayı bulunamadı; Genel Kurul, yediye on bir kala kapandı.", "sonra": 0.9}
+    {
+     "metin": "Sıra CHP’nin önerisine geldiğinde, yoklama istendi.",
+     "sonra": 0.3
+    },
+    {
+     "metin": "Yeter sayı bulunamadı; Genel Kurul, yediye on bir kala kapandı.",
+     "sonra": 0.6
+    }
    ]
   },
   {
    "tip": "siradaki",
-   "gun": 1, "ay": "Aralık", "gun_adi": "Salı", "saat": "15.00",
+   "gun": 1,
+   "ay": "Aralık",
+   "gun_adi": "Salı",
+   "saat": "15.00",
    "gundem": "2027 bütçesi",
    "gundem_tetik": "Gündemde",
    "ses": [
-    {"metin": "Meclis, salı günü yeniden toplanıyor.", "sonra": 0.3},
-    {"metin": "Gündemde, 2027 bütçesi var."}
+    {
+     "metin": "Meclis, salı günü yeniden toplanıyor.",
+     "sonra": 0.3
+    },
+    {
+     "metin": "Gündemde, 2027 bütçesi var."
+    }
    ]
   }
  ],
  "sosyal": {
   "youtube_baslik": "Meclis’te bir Perşembe: yoklamada yeter sayı bulunamadı | 26 Kasım 2026",
-  "youtube_aciklama": "TBMM Genel Kurulu’nun 26 Kasım 2026 Perşembe günkü 22. Birleşimi, resmî tutanaktan kısa ve tarafsız bir özet.\n\n• Gündem dışı konuşmalar: Yozgat (MHP), İstanbul (DEM Parti), Erzurum (AK Parti)\n• 46 milletvekili 49 kısa açıklama yaptı: fon mağdurları, Eskişehir’deki helikopter kazası, elektrik kesintileri, esnaf ve emekliler öne çıktı\n• Yeni Yol ve İYİ Parti’nin araştırma önerileri kabul edilmedi\n• CHP’nin önerisinin oylamasında yoklama istendi; toplantı yeter sayısı bulunamadı ve birleşim 18.49’da kapandı\n• Genel Kurul 1 Aralık Salı 15.00’te toplanacak; gündemde 2027 bütçesi var\n\nKaynak: TBMM Genel Kurul tutanağı, 28. Dönem 5. Yasama Yılı 22. Birleşim (ham tutanak)\nTüm tutanaklar ve oylamalar: https://firatersin.github.io/tbmm-tutanak/\n\n#TBMM #Meclis #GenelKurul #MeclisNeYapıyor",
-  "instagram_aciklama": "Meclis’te bir Perşembe · 26 Kasım 2026, 22. Birleşim\n\n46 milletvekili söz aldı; fon mağdurları, Eskişehir’deki helikopter kazası ve elektrik kesintileri öne çıktı. Üç partinin araştırma önerisinden ikisi kabul edilmedi; üçüncüsünün oylamasında yeter sayı bulunamadı ve Genel Kurul 18.49’da kapandı. Sıradaki birleşim 1 Aralık Salı, gündemde 2027 bütçesi var.\n\nKaynak: TBMM Genel Kurul tutanağı (ham)\n\n#TBMM #Meclis #GenelKurul #MeclisNeYapıyor #Siyaset #Gündem",
-  "etiketler": "TBMM, Meclis, Genel Kurul, Meclis Ne Yapıyor, 2027 bütçesi, yeter sayı"
+  "youtube_aciklama": "TBMM Genel Kurulu, 26 Kasım 2026 Perşembe, 22. Birleşim. Resmî tutanaktan bir dakikalık özet.\n\n• Gündem dışı konuşmalar: Yozgat (MHP), İstanbul (DEM Parti), Erzurum (AK Parti)\n• 46 milletvekili 49 kısa açıklama yaptı: fon mağdurları, Eskişehir’deki helikopter kazası, elektrik kesintileri, esnaf ve emekliler öne çıktı\n• Yeni Yol ve İYİ Parti’nin araştırma önerileri kabul edilmedi\n• CHP’nin önerisinin oylamasında yoklama istendi; toplantı yeter sayısı bulunamadı, birleşim 18.49’da kapandı\n• Genel Kurul 1 Aralık Salı 15.00’te toplanacak; gündemde 2027 bütçesi var\n\nKaynak: TBMM Genel Kurul tutanağı, 28. Dönem 5. Yasama Yılı 22. Birleşim (ham tutanak)\nTüm tutanaklar ve oylamalar: https://firatersin.github.io/tbmm-tutanak/\n\n#TBMM #Meclis #GenelKurul #MeclisNeYapıyor #2027Bütçesi",
+  "instagram_aciklama": "Meclis’te bir Perşembe · 26 Kasım 2026, 22. Birleşim\n\n46 milletvekili söz aldı; fon mağdurları, Eskişehir’deki helikopter kazası ve elektrik kesintileri öne çıktı. Yeni Yol ve İYİ Parti’nin araştırma önerileri kabul edilmedi. CHP’nin önerisinin oylamasında yeter sayı bulunamadı ve Genel Kurul 18.49’da kapandı.\n\nSıradaki birleşim 1 Aralık Salı. Gündemde 2027 bütçesi var.\n\nKaynak: TBMM Genel Kurul tutanağı (ham)\n\n#TBMM #Meclis #GenelKurul #MeclisNeYapıyor #Gündem #2027Bütçesi",
+  "etiketler": "TBMM, Meclis, Genel Kurul, Meclis Ne Yapıyor, 2027 bütçesi, yeter sayı, araştırma önergesi"
+ },
+ "kapak": {
+  "ust": "26 Kasım 2026 · Perşembe",
+  "baslik": "Yoklamada yeter sayı bulunamadı",
+  "alt": "46 milletvekili söz aldı, iki araştırma önerisi reddedildi",
+  "gorsel": "yoklama"
  }
 }

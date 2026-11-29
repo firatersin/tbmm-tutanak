@@ -243,18 +243,18 @@ const SAHNE = {
     const T0 = s.bas, T1 = s.son;
     if (t < T0 - 1 || t > T1 + .3) return;
     const morf = s.sonraki === 'kapanis' && s.oneriler.some(o => o.sonuc === 'sirada');
-    const cik = ar(t, T1 - 1.0, T1 - .1, E.icDis);
+    const cik = ar(t, T1 - .75, T1 - .05, E.icDis);
     yukselenYazi(c, s.baslik, M, 560 - 120 * cik, ar(t, T0 - .1, T0 + .5), { aile: SERIF, boyut: 76, agirlik: 500, aralik: -1.5, alfa: 1 - cik });
     s.oneriler.slice(0, 3).forEach((o, i) => {
       let k = YUVA(i), alfa = 1;
       const tasinan = morf && o.sonuc === 'sirada';
-      if (!tasinan) { k = { ...k, x: k.x - 1100 * ar(t, T1 - 1.0 + i * .08, T1 - .3 + i * .08, E.giris) }; alfa = 1 - ar(t, T1 - .9, T1 - .3); }
+      if (!tasinan) { k = { ...k, x: k.x - 1100 * ar(t, T1 - .75 + i * .08, T1 - .15 + i * .08, E.giris) }; alfa = 1 - ar(t, T1 - .7, T1 - .2); }
       else k = lerpKutu(k, BASLIK, cik);
       if (t >= T0 && !(tasinan && t > T1)) kartGovde(c, k, alfa);
       const ta = z.tetik(o.tetik, true, T0 + 2 + i * 2.4) - .3;   // mühür "…reddedildi" söylenirken basılır
       const damga = o.sonuc === 'sirada' ? 0 : ar(t, ta, ta + .45);
       const soluk = o.sonuc === 'ret' ? 1 - .42 * ar(t, ta + .35, ta + .8) : 1;
-      const ia = ar(t, T0 - .25 + i * .15, T0 + .25 + i * .15) * (tasinan ? 1 - ar(t, T1 - 1.0, T1 - .65, E.dogrusal) : alfa);
+      const ia = ar(t, T0 - .25 + i * .15, T0 + .25 + i * .15) * (tasinan ? 1 - ar(t, T1 - .75, T1 - .45, E.dogrusal) : alfa);
       if (ia > 0) {
         c.save(); c.globalAlpha = ia * soluk;
         partiKare(c, o.parti, k.x + 32, k.y + 34, 26);
@@ -265,7 +265,7 @@ const SAHNE = {
       if (o.sonuc === 'ret') muhur(c, k.x + k.w - 180, k.y + k.h / 2, damga, 'KABUL EDİLMEDİ', R.ret, 'carpi', alfa);
       else if (o.sonuc === 'kabul') muhur(c, k.x + k.w - 170, k.y + k.h / 2, damga, 'KABUL EDİLDİ', R.kabul, null, alfa);
       else {
-        const g = ar(t, T0 + 1.8, T0 + 2.3) * (1 - ar(t, T1 - 1.0, T1 - .7));
+        const g = ar(t, T0 + 1.8, T0 + 2.3) * (1 - ar(t, T1 - .75, T1 - .5));
         if (g > 0) {
           const nabiz = .5 + .5 * Math.sin((t - T0) * Math.PI * 1.6);
           c.save(); c.globalAlpha = g;
@@ -433,7 +433,7 @@ const SAHNE = {
     const x0 = 540 - (g1 + g2) / 2;
     yukselenYazi(c, 'Meclis', x0, 800, ar(t, tl + .1, tl + .65), { aile: SERIF, boyut: lb, agirlik: 600 });
     yukselenYazi(c, 'Ne Yapıyor', x0 + g1, 800, ar(t, tl + .2, tl + .75), { aile: SERIF, boyut: lb, italik: true, renk: R.murekkep3 });
-    yazi(c, 'Taraf tutmadan, kaynağıyla, sade bir dille.', 540, 880, { boyut: 38, renk: R.murekkep2, hiza: 'center', alfa: ar(t, tl + .4, tl + .9) });
+    yazi(c, 'Meclis’te olanlar, her gün güncel.', 540, 880, { boyut: 38, renk: R.murekkep2, hiza: 'center', alfa: ar(t, tl + .4, tl + .9) });
     yazi(c, b.kaynak_notu, 540, 1340, { boyut: 26, renk: R.murekkep3, hiza: 'center', alfa: ar(t, tl + .5, tl + 1.0) });
   },
 };

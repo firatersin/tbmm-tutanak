@@ -423,7 +423,7 @@ function sahne6(c, t) {
   const x0 = 540 - (g1 + g2) / 2;
   yukselenYazi(c, 'Meclis', x0, 800, ar(t, 56.95, 57.5), { aile: SERIF, boyut: lb, agirlik: 600 });
   yukselenYazi(c, 'Ne Yapıyor', x0 + g1, 800, ar(t, 57.05, 57.6), { aile: SERIF, boyut: lb, italik: true, renk: R.murekkep3 });
-  yazi(c, 'Taraf tutmadan, kaynağıyla, sade bir dille.', 540, 880, { boyut: 38, renk: R.murekkep2, hiza: 'center', alfa: ar(t, 57.25, 57.75) });
+  yazi(c, 'Meclis’te olanlar, her gün güncel.', 540, 880, { boyut: 38, renk: R.murekkep2, hiza: 'center', alfa: ar(t, 57.25, 57.75) });
   yazi(c, 'Kaynak: TBMM Genel Kurul tutanağı · 22. Birleşim (ham tutanak)', 540, 1340, { boyut: 26, renk: R.murekkep3, hiza: 'center', alfa: ar(t, 57.35, 57.85) });
 }
 
