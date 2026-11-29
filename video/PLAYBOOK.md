@@ -49,7 +49,7 @@ grup başkanvekillerinin değindiği konular önceliklidir. Özet cümlesi ≤ 5
 ## 3. Senaryo
 
 ### Uzunluk
-- Video **en fazla 59,5 sn** (Shorts sınırı). `hazirla.js` aşarsa uyarır; o zaman senaryo kısaltılır.
+- Video **en fazla 59,9 sn** (Shorts sınırı 60 sn). `hazirla.js` aşarsa uyarır; o zaman senaryo kısaltılır.
 - Seslendirme metni toplam **85–100 kelime** civarı; ekranda okunacak bilgi varsa araya sessizlik (`sonra`) konur.
 
 ### Sahneler (sıra sabittir; olmayan sahne atlanır)
@@ -152,7 +152,7 @@ Depo kökünde (`tbmm-tutanak/`), Node için `NODE_PATH` puppeteer-core ve mp4-m
 
 - `node video/disa-aktar.js <anahtar> --kare <her sahnenin ortası ve mühür/geçiş anları>` ile kareleri üret ve
   **bak**: metin taşması, kartın altyazıya değmesi, boş kalan sahne, yanlış parti/isim.
-- Kontrol listesi: video ≤ 59,5 sn · her sayı olgular.json ile aynı · parti adları doğru · yorum içeren kelime yok ·
+- Kontrol listesi: video ≤ 59,9 sn · her sayı olgular.json ile aynı · parti adları doğru · yorum içeren kelime yok ·
   altyazı seslendirmeyle aynı · takip çağrısı ve logo görünüyor.
 - Sorun varsa `bolum.json`'u düzelt ve `hazirla.js`'i yeniden çalıştır (seslendirme değişmediyse yeniden üretme).
 
@@ -192,7 +192,7 @@ Hata olursa neyin bozulduğunu söyleyen tek satır.
 ## 10. Hata durumları
 
 - Seslendirme üretilemedi/indirilemedi → Sheet'e "Hata" + not, bildirim; diğer adımlar yapılmaz.
-- Video 59,5 sn'yi aşıyor → senaryoyu kısalt (önce konu sayısını 5→4, sonra `sonra` sürelerini azalt).
+- Video 59,9 sn'yi aşıyor → senaryoyu kısalt (önce konu sayısını 5→4, sonra `sonra` sürelerini azalt).
 - Eşleşmeyen milletvekili (parti bulunamadı) → parti dağılımında "?" kalmaz: ad/il ile üye listesinde ara;
   bulunamazsa o kişiyi dağılımdan çıkar ve Notlar'a yaz.
 - Tutanak ham ve sonradan "Tam" gelirse video yeniden üretilmez.
