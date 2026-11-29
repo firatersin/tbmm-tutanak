@@ -1,0 +1,267 @@
+[
+ {
+  "id": "acilis.ses1",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.ses1",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.ses2",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.alanlar",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.konusmacilar[0]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.konusmacilar[0].madde[0]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.konusmacilar[0].madde[1]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.konusmacilar[1]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.konusmacilar[1].madde[0]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.konusmacilar[1].madde[1]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.konusmacilar[2]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.konusmacilar[2].madde[0]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "gundem_disi.konusmacilar[2].madde[1]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.ses1",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.ses2",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.alanlar",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[0]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[1]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[2]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[3]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[4]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[5]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[6]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[7]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[8]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.dagilim[9]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.konular[0]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.konular[1]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.konular[2]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.konular[3]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "soz_alanlar.konular[4]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "oneriler.ses1",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "oneriler.ses2",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "oneriler.ses3",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "oneriler.alanlar",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "oneriler.oneriler[0]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "oneriler.oneriler[1]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "oneriler.oneriler[2]",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "kapanis.ses1",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "kapanis.ses2",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "kapanis.alanlar",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "kapanis.bant",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "siradaki.ses1",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "siradaki.ses2",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "siradaki.alanlar",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "sandalye_dagilimi",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "manset",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "kapak",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "sosyal.youtube_baslik",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "sosyal.youtube_aciklama",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "sosyal.instagram_aciklama",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "sosyal.tiktok_aciklama",
+  "karar": "destekliyor",
+  "gerekce": ""
+ },
+ {
+  "id": "sosyal.etiketler",
+  "karar": "destekliyor",
+  "gerekce": ""
+ }
+]

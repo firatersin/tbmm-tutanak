@@ -22,7 +22,7 @@
   ],
   [
    "CHP",
-   45
+   44
   ],
   [
    "İYİ Parti",
@@ -34,7 +34,7 @@
   ],
   [
    "Bağımsız",
-   12
+   13
   ],
   [
    "HÜDA PAR",
@@ -49,19 +49,19 @@
    3
   ],
   [
-   "DBP",
-   2
-  ],
-  [
    "EMEP",
    2
   ],
   [
-   "DP",
-   1
+   "DBP",
+   2
   ],
   [
    "DSP",
+   1
+  ],
+  [
+   "DP",
    1
   ],
   [
@@ -191,7 +191,7 @@
     },
     {
      "ad": "Elektrik kesintileri",
-     "ozet": "Hatay ve Artvin’de uzun süren kesintiler anlatıldı",
+     "ozet": "Hatay ve Artvin’deki kesintiler anlatıldı",
      "ikon": "ampul",
      "tetik": "elektrik"
     },
@@ -283,7 +283,7 @@
    "ay": "Aralık",
    "gun_adi": "Salı",
    "saat": "15.00",
-   "gundem": "2027 bütçesi",
+   "gundem": "Kanun teklifleri",
    "gundem_tetik": "Gündemde",
    "ses": [
     {
@@ -291,16 +291,18 @@
      "sonra": 0.3
     },
     {
-     "metin": "Gündemde, 2027 bütçesi var."
+     "metin": "Gündemde, kanun teklifleri var."
     }
    ]
   }
  ],
  "sosyal": {
-  "youtube_baslik": "Meclis’te bir Perşembe: yoklamada yeter sayı bulunamadı | 26 Kasım 2026",
-  "youtube_aciklama": "TBMM Genel Kurulu, 26 Kasım 2026 Perşembe, 22. Birleşim. Resmî tutanaktan bir dakikalık özet.\n\n• Gündem dışı konuşmalar: Yozgat (MHP), İstanbul (DEM Parti), Erzurum (AK Parti)\n• 46 milletvekili 49 kısa açıklama yaptı: fon mağdurları, Eskişehir’deki helikopter kazası, elektrik kesintileri, esnaf ve emekliler öne çıktı\n• Yeni Yol ve İYİ Parti’nin araştırma önerileri kabul edilmedi\n• CHP’nin önerisinin oylamasında yoklama istendi; toplantı yeter sayısı bulunamadı, birleşim 18.49’da kapandı\n• Genel Kurul 1 Aralık Salı 15.00’te toplanacak; gündemde 2027 bütçesi var\n\nKaynak: TBMM Genel Kurul tutanağı, 28. Dönem 5. Yasama Yılı 22. Birleşim (ham tutanak)\nTüm tutanaklar ve oylamalar: https://firatersin.github.io/tbmm-tutanak/\n\n#TBMM #Meclis #GenelKurul #MeclisNeYapıyor #2027Bütçesi",
-  "instagram_aciklama": "Meclis’te bir Perşembe · 26 Kasım 2026, 22. Birleşim\n\n46 milletvekili söz aldı; fon mağdurları, Eskişehir’deki helikopter kazası ve elektrik kesintileri öne çıktı. Yeni Yol ve İYİ Parti’nin araştırma önerileri kabul edilmedi. CHP’nin önerisinin oylamasında yeter sayı bulunamadı ve Genel Kurul 18.49’da kapandı.\n\nSıradaki birleşim 1 Aralık Salı. Gündemde 2027 bütçesi var.\n\nKaynak: TBMM Genel Kurul tutanağı (ham)\n\n#TBMM #Meclis #GenelKurul #MeclisNeYapıyor #Gündem #2027Bütçesi",
-  "etiketler": "TBMM, Meclis, Genel Kurul, Meclis Ne Yapıyor, 2027 bütçesi, yeter sayı, araştırma önergesi"
+  "manset": "Helikopter kazası araştırması oylanırken yeter sayı bulunamadı",
+  "youtube_baslik": "Helikopter kazası araştırması oylanırken yeter sayı bulunamadı | 26 Kasım 2026 · 22. Birleşim",
+  "youtube_aciklama": "Helikopter kazası araştırması oylanırken yeter sayı bulunamadı.\n\nTBMM Genel Kurulu, 26 Kasım 2026 Perşembe · 22. Birleşim. Resmî tutanaktan bir dakikalık özet.\n\n• Gündem dışı konuşmalar: Yozgat (MHP), İstanbul (DEM Parti), Erzurum (AK Parti)\n• 46 milletvekili 49 kısa açıklama yaptı: fon mağdurları, Eskişehir’deki helikopter kazası, elektrik kesintileri, esnaf ve emekliler öne çıktı\n• Yeni Yol ve İYİ Parti’nin araştırma önerileri kabul edilmedi\n• CHP’nin askerî hava aracı kazalarına ilişkin araştırma önerisinin oylamasında yoklama istendi; toplantı yeter sayısı bulunamadı, birleşim 18.49’da kapandı\n• Genel Kurul, kanun teklifleri ile komisyonlardan gelen diğer işleri görüşmek için 1 Aralık Salı 15.00’te toplanacak\n\nKaynak: TBMM Genel Kurul tutanağı, 28. Dönem 5. Yasama Yılı 22. Birleşim (ham tutanak)\nTüm tutanaklar ve oylamalar: https://firatersin.github.io/tbmm-tutanak/\n\n#TBMM #Meclis #GenelKurul #MeclisNeYapıyor #YeterSayı",
+  "instagram_aciklama": "Helikopter kazası araştırması oylanırken yeter sayı bulunamadı\n26 Kasım 2026 Perşembe · 22. Birleşim\n\n46 milletvekili söz aldı; fon mağdurları, Eskişehir’deki helikopter kazası ve elektrik kesintileri öne çıktı. Yeni Yol ve İYİ Parti’nin araştırma önerileri kabul edilmedi. CHP’nin askerî hava aracı kazalarına ilişkin önerisinin oylamasında yeter sayı bulunamadı ve Genel Kurul 18.49’da kapandı.\n\nSıradaki birleşim 1 Aralık Salı 15.00’te.\n\nKaynak: TBMM Genel Kurul tutanağı (ham)\n\n#TBMM #Meclis #GenelKurul #MeclisNeYapıyor #Gündem #YeterSayı",
+  "tiktok_aciklama": "Helikopter kazası araştırması oylanırken yeter sayı bulunamadı\n26 Kasım 2026 Perşembe · 22. Birleşim\n\n46 milletvekili söz aldı; Yeni Yol ve İYİ Parti’nin araştırma önerileri reddedildi, Genel Kurul 18.49’da kapandı. Sıradaki birleşim 1 Aralık Salı.\n\n#TBMM #Meclis #GenelKurul #MeclisNeYapıyor #gündem #siyaset",
+  "etiketler": "TBMM, Meclis, Genel Kurul, Meclis Ne Yapıyor, helikopter kazası, Meclis araştırması, yeter sayı, araştırma önergesi"
  },
  "kapak": {
   "ust": "26 Kasım 2026 · Perşembe",

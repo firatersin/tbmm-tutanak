@@ -1,0 +1,396 @@
+{
+ "acilis.ses1": {
+  "metin": "Perşembe günü Meclis’te neler oldu?",
+  "alinti": [],
+  "olgu": [
+   "tarih"
+  ]
+ },
+ "acilis.ses2": {
+  "metin": "Kısaca anlatalım.",
+  "alinti": [],
+  "olgu": [],
+  "cerceve": true
+ },
+ "gundem_disi.ses1": {
+  "metin": "Genel Kurul, saat ikiyi bir geçe açıldı.",
+  "alinti": [
+   "TBMM Genel Kurulu saat 14.01’de açılarak dört oturum yaptı."
+  ],
+  "olgu": []
+ },
+ "gundem_disi.ses2": {
+  "metin": "İlk sözler; Yozgat, İstanbul ve Erzurum içindi.",
+  "alinti": [
+   "Yozgat Milletvekili İbrahim Ethem Sedef, Yozgat’a,",
+   "İstanbul Milletvekili Cengiz Çiçek, İstanbul'un yerel sorunlarına,",
+   "Erzurum Milletvekili Mehmet Emin Öz, Erzurum'da Devlet Su İşleri",
+   "İlişkin gündem dışı birer konuşma yaptılar."
+  ],
+  "olgu": []
+ },
+ "gundem_disi.alanlar": {
+  "metin": "acilis_saati: 14.01 · oturum: 4",
+  "alinti": [
+   "TBMM Genel Kurulu saat 14.01’de açılarak dört oturum yaptı."
+  ],
+  "olgu": []
+ },
+ "gundem_disi.konusmacilar[0]": {
+  "metin": "il: Yozgat · ad: İbrahim Ethem Sedef · parti: MHP",
+  "alinti": [],
+  "olgu": [
+   "gundem_disi[0].il",
+   "gundem_disi[0].ad",
+   "gundem_disi[0].parti"
+  ]
+ },
+ "gundem_disi.konusmacilar[0].madde[0]": {
+  "metin": "Göçü durdurmak için sanayi ve istihdam yatırımı",
+  "alinti": [
+   "ilimiz yıllardır göç veren iller arasında yer almaktadır",
+   "yeni sanayi yatırımları, üretim tesisleri, organize sanayi bölgelerinin güçlendirilmesi ve istihdam oluşturacak kamu yatırımları tersine göçün önünü açacaktır"
+  ],
+  "olgu": []
+ },
+ "gundem_disi.konusmacilar[0].madde[1]": {
+  "metin": "Çevre yolu ve şehir merkezindeki otopark sorunu",
+  "alinti": [
+   "Yozgat çevre yolunun bir an önce hayata geçirilmesini bekliyoruz",
+   "Bir diğer önemli meselemiz Yozgat şehir merkezindeki otopark sorunudur"
+  ],
+  "olgu": []
+ },
+ "gundem_disi.konusmacilar[1]": {
+  "metin": "il: İstanbul · ad: Cengiz Çiçek · parti: DEM Parti",
+  "alinti": [],
+  "olgu": [
+   "gundem_disi[1].il",
+   "gundem_disi[1].ad",
+   "gundem_disi[1].parti"
+  ]
+ },
+ "gundem_disi.konusmacilar[1].madde[0]": {
+  "metin": "İşaret dili tercümanı yalnızca 2 hastanede var",
+  "alinti": [
+   "koca İstanbul'da işitme engelli ve sağır yurttaşlarımızın sağlık erişimine ulaşması için sadece 2 hastanede tercüman var, işaret dili tercümanı sadece 2 hastanede var"
+  ],
+  "olgu": []
+ },
+ "gundem_disi.konusmacilar[1].madde[1]": {
+  "metin": "İşaret dilinin ana dil olarak tanınması talebi",
+  "alinti": [
+   "biz işaret dilinin ana dil olarak kabul edilmesini istiyoruz"
+  ],
+  "olgu": []
+ },
+ "gundem_disi.konusmacilar[2]": {
+  "metin": "il: Erzurum · ad: Mehmet Emin Öz · parti: AK Parti",
+  "alinti": [],
+  "olgu": [
+   "gundem_disi[2].il",
+   "gundem_disi[2].ad",
+   "gundem_disi[2].parti"
+  ]
+ },
+ "gundem_disi.konusmacilar[2].madde[0]": {
+  "metin": "2003’ten bu yana DSİ yatırımı yaklaşık 103 milyar TL",
+  "alinti": [
+   "2003'ten 2026'ya kadar Erzurum'da gerçekleştirdiğimiz DSİ yatırımlarının tutarı yaklaşık 103 milyar liradır"
+  ],
+  "olgu": []
+ },
+ "gundem_disi.konusmacilar[2].madde[1]": {
+  "metin": "Söylemez Barajı ile 350 bin dekar sulama hedefi",
+  "alinti": [
+   "Söylemez Barajı'yla 350 bin dekar tarım arazisini suya kavuşturmayı"
+  ],
+  "olgu": []
+ },
+ "soz_alanlar.ses1": {
+  "metin": "Ardından, 46 milletvekili söz aldı:",
+  "alinti": [],
+  "olgu": [
+   "aciklama_yapan_sayisi"
+  ]
+ },
+ "soz_alanlar.ses2": {
+  "metin": "fon mağdurları, Eskişehir’deki helikopter kazası, elektrik kesintileri, esnaf ve emekliler.",
+  "alinti": [
+   "Karaman Milletvekili İsmail Atakan Ünver, fon vurgununa",
+   "Eskişehir'de düşen askerî helikopterde şehit olan 5 askere",
+   "Hatay’daki elektrik kesintilerine",
+   "Kocaeli Milletvekili Mehmet Aşıla, esnafların sıkıntılarına",
+   "emeklilere ve emeklilikte adalet bekleyenlere"
+  ],
+  "olgu": []
+ },
+ "soz_alanlar.alanlar": {
+  "metin": "kisi: 46 · aciklama: 49",
+  "alinti": [],
+  "olgu": [
+   "aciklama_yapan_sayisi",
+   "aciklama_sayisi"
+  ]
+ },
+ "soz_alanlar.dagilim[0]": {
+  "metin": "Yeni Parti, 15",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.dagilim[1]": {
+  "metin": "CHP, 7",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.dagilim[2]": {
+  "metin": "DEM Parti, 7",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.dagilim[3]": {
+  "metin": "AK Parti, 4",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.dagilim[4]": {
+  "metin": "MHP, 4",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.dagilim[5]": {
+  "metin": "Yeni Yol, 4",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.dagilim[6]": {
+  "metin": "İYİ Parti, 2",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.dagilim[7]": {
+  "metin": "DSP, 1",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.dagilim[8]": {
+  "metin": "YRP, 1",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.dagilim[9]": {
+  "metin": "HÜDA PAR, 1",
+  "alinti": [],
+  "olgu": [
+   "aciklama_parti_dagilimi"
+  ]
+ },
+ "soz_alanlar.konular[0]": {
+  "metin": "ad: Fon mağdurları · ozet: Anaparaların ödenip ödenmeyeceği hükûmete soruldu",
+  "alinti": [
+   "Bursa Milletvekili Hasan Öztürk, fon mağdurlarının cevabını beklediği bazı soruları sormak istediğine",
+   "Bugün o insanların Cevdet Yılmaz, Mehmet Şimşek ve Akın Gürlek'ten cevabını beklediği bazı soruları ben buradan soruyorum",
+   "Tüm fonlardaki anaparaları ödeyecek misiniz?"
+  ],
+  "olgu": []
+ },
+ "soz_alanlar.konular[1]": {
+  "metin": "ad: Eskişehir’de düşen askerî helikopter · ozet: Eğitim uçuşunda 5 asker şehit oldu; araştırma istendi",
+  "alinti": [
+   "Eskişehir'de eğitim uçuşu sırasında düşen askerî helikopterde şehit olan 5 askerimize",
+   "özellikle Eskişehir'deki askerî havacılık faaliyetlerinin tüm yönleriyle araştırılması"
+  ],
+  "olgu": []
+ },
+ "soz_alanlar.konular[2]": {
+  "metin": "ad: Elektrik kesintileri · ozet: Hatay ve Artvin’deki kesintiler anlatıldı",
+  "alinti": [
+   "Hatay Milletvekili Mehmet Güzelmansur, Hatay’daki elektrik kesintilerine",
+   "Artvin'de az da olsa yağmur ve kar yağınca uzun saatler süren elektrik kesintileri"
+  ],
+  "olgu": []
+ },
+ "soz_alanlar.konular[3]": {
+  "metin": "ad: Esnafın sorunları · ozet: Kapanan dükkânlar; zincir marketlere düzenleme talebi",
+  "alinti": [
+   "Ardahan'da kepenk kapatan küçük esnaflara",
+   "Zincir marketlerin açılışına nüfus kriteri getirilmeli"
+  ],
+  "olgu": []
+ },
+ "soz_alanlar.konular[4]": {
+  "metin": "ad: Emekliler · ozet: Maaşların yetersizliği; kademeli emeklilik çağrısı",
+  "alinti": [
+   "Bugün milyonlarca emekli aldığı maaşla geçinemiyor",
+   "DEM PARTİ olarak kademeli emeklilik kanun teklifimizi Meclis Başkanlığına sunduk"
+  ],
+  "olgu": []
+ },
+ "oneriler.ses1": {
+  "metin": "Üç parti, Meclis araştırması istedi.",
+  "alinti": [
+   "Meclis araştırması önergesinin diğer önergelerin önüne alınarak"
+  ],
+  "olgu": [],
+  "sayilan": [
+   "YENİ YOL Grubunun, 26/11/2026 tarihinde",
+   "İYİ Parti Grubunun, 26/11/2026 tarihinde",
+   "CHP Grubunun, 26/11/2026 tarihinde"
+  ]
+ },
+ "oneriler.ses2": {
+  "metin": "Yeni Yol’un önerisi reddedildi.",
+  "alinti": [
+   "YENİ YOL Grubunun, 26/11/2026 tarihinde",
+   "önerileri yapılan görüşmelerden sonra kabul edilmedi"
+  ],
+  "olgu": []
+ },
+ "oneriler.ses3": {
+  "metin": "İYİ Parti’nin önerisi de reddedildi.",
+  "alinti": [
+   "İYİ Parti Grubunun, 26/11/2026 tarihinde",
+   "önerileri yapılan görüşmelerden sonra kabul edilmedi"
+  ],
+  "olgu": []
+ },
+ "oneriler.alanlar": {
+  "metin": "baslik: 3 parti, 3 araştırma önerisi",
+  "alinti": [
+   "Meclis araştırması önergesinin diğer önergelerin önüne alınarak"
+  ],
+  "olgu": [],
+  "sayilan": [
+   "YENİ YOL Grubunun, 26/11/2026 tarihinde",
+   "İYİ Parti Grubunun, 26/11/2026 tarihinde",
+   "CHP Grubunun, 26/11/2026 tarihinde"
+  ]
+ },
+ "oneriler.oneriler[0]": {
+  "metin": "parti: Yeni Yol · konu: Tera Portföy fon tasfiyelerindeki kayıplar · sonuc: ret",
+  "alinti": [
+   "YENİ YOL Grubunun, 26/11/2026 tarihinde Grup Başkan Vekili İstanbul Milletvekili Bülent Kaya tarafından, Tera Portföy Yönetimi AŞ'nin tasfiye kapsamına alınan yatırım fonlarının",
+   "önerileri yapılan görüşmelerden sonra kabul edilmedi"
+  ],
+  "olgu": []
+ },
+ "oneriler.oneriler[1]": {
+  "metin": "parti: İYİ Parti · konu: TSK’ya ait kara ve hava araçlarındaki kazalar · sonuc: ret",
+  "alinti": [
+   "İYİ Parti Grubunun, 26/11/2026 tarihinde Grup Başkan Vekili Antalya Milletvekili Uğur Poyraz tarafından, Türk Silahlı Kuvvetlerine ait kara ve hava araçlarında meydana gelen kazaların",
+   "önerileri yapılan görüşmelerden sonra kabul edilmedi"
+  ],
+  "olgu": []
+ },
+ "oneriler.oneriler[2]": {
+  "metin": "parti: CHP · konu: Askerî hava aracı kazaları (Eskişehir) · sonuc: sirada",
+  "alinti": [
+   "CHP Grubunun, 26/11/2026 tarihinde Grup Başkan Vekili Balıkesir Milletvekili Serkan Sarı tarafından, Türk Silahlı Kuvvetlerine ait uçak ve helikopterlerin karıştığı kazaların",
+   "özellikle Eskişehir'deki askerî havacılık faaliyetlerinin tüm yönleriyle araştırılması",
+   "oylaması sırasında istem üzerine yapılan yoklamalarda toplantı yeter sayısı bulunamadı"
+  ],
+  "olgu": []
+ },
+ "kapanis.ses1": {
+  "metin": "Sıra CHP’nin önerisine geldiğinde, yoklama istendi.",
+  "alinti": [
+   "CHP Grubunun, 26/11/2026 tarihinde",
+   "oylaması sırasında istem üzerine yapılan yoklamalarda toplantı yeter sayısı bulunamadı"
+  ],
+  "olgu": []
+ },
+ "kapanis.ses2": {
+  "metin": "Yeter sayı bulunamadı; Genel Kurul, yediye on bir kala kapandı.",
+  "alinti": [
+   "Yapılan yoklamalar sonucunda toplantı yeter sayısı bulunamadığından",
+   "18.49'da birleşime son verildi"
+  ],
+  "olgu": []
+ },
+ "kapanis.alanlar": {
+  "metin": "yeter_sayi_yok: True · saat: 18.49",
+  "alinti": [
+   "Yapılan yoklamalar sonucunda toplantı yeter sayısı bulunamadığından",
+   "18.49'da birleşime son verildi"
+  ],
+  "olgu": []
+ },
+ "kapanis.bant": {
+  "metin": "parti: CHP · ust: CHP’NİN ÖNERİSİ OYLANIYOR · konu: Askerî hava aracı kazaları araştırması",
+  "alinti": [
+   "CHP Grubunun, 26/11/2026 tarihinde Grup Başkan Vekili Balıkesir Milletvekili Serkan Sarı tarafından, Türk Silahlı Kuvvetlerine ait uçak ve helikopterlerin karıştığı kazaların",
+   "oylaması sırasında istem üzerine yapılan yoklamalarda toplantı yeter sayısı bulunamadı"
+  ],
+  "olgu": []
+ },
+ "siradaki.ses1": {
+  "metin": "Meclis, salı günü yeniden toplanıyor.",
+  "alinti": [
+   "1 Aralık 2026 Salı günü saat 15.00'te toplanmak üzere"
+  ],
+  "olgu": []
+ },
+ "siradaki.ses2": {
+  "metin": "Gündemde, kanun teklifleri var.",
+  "alinti": [
+   "kanun teklifleri ile komisyonlardan gelen diğer işleri sırasıyla görüşmek için 1 Aralık 2026 Salı Günü saat 15.00'te toplanmak üzere"
+  ],
+  "olgu": []
+ },
+ "siradaki.alanlar": {
+  "metin": "gun: 1 · ay: Aralık · gun_adi: Salı · saat: 15.00 · gundem: Kanun teklifleri",
+  "alinti": [
+   "kanun teklifleri ile komisyonlardan gelen diğer işleri sırasıyla görüşmek için 1 Aralık 2026 Salı Günü saat 15.00'te toplanmak üzere"
+  ],
+  "olgu": []
+ },
+ "sandalye_dagilimi": {
+  "metin": "AK Parti, 283, Yeni Parti, 90, DEM Parti, 56, MHP, 46, CHP, 44, İYİ Parti, 26, Yeni Yol, 20, Bağımsız, 13, HÜDA PAR, 4, TİP, 3, YRP, 3, EMEP, 2, DBP, 2, DSP, 1, DP, 1, Saadet, 1",
+  "alinti": [],
+  "olgu": [
+   "sandalye_dagilimi"
+  ]
+ },
+ "manset": {
+  "metin": "Helikopter kazası araştırması oylanırken yeter sayı bulunamadı",
+  "alinti": [
+   "CHP Grubunun, 26/11/2026 tarihinde Grup Başkan Vekili Balıkesir Milletvekili Serkan Sarı tarafından, Türk Silahlı Kuvvetlerine ait uçak ve helikopterlerin karıştığı kazaların",
+   "özellikle Eskişehir'deki askerî havacılık faaliyetlerinin tüm yönleriyle araştırılması",
+   "oylaması sırasında istem üzerine yapılan yoklamalarda toplantı yeter sayısı bulunamadı"
+  ],
+  "olgu": []
+ },
+ "kapak": {
+  "metin": "ust: 26 Kasım 2026 · Perşembe · baslik: Yoklamada yeter sayı bulunamadı · alt: 46 milletvekili söz aldı, iki araştırma önerisi reddedildi",
+  "alinti": [
+   "oylaması sırasında istem üzerine yapılan yoklamalarda toplantı yeter sayısı bulunamadı",
+   "önerileri yapılan görüşmelerden sonra kabul edilmedi"
+  ],
+  "olgu": [
+   "tarih",
+   "aciklama_yapan_sayisi"
+  ],
+  "sayilan": [
+   "YENİ YOL Grubunun, 26/11/2026 tarihinde",
+   "İYİ Parti Grubunun, 26/11/2026 tarihinde"
+  ]
+ }
+}

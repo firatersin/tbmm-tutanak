@@ -74,8 +74,8 @@
   },
   {
    "bas": 46.1,
-   "sure": 2.5,
-   "metin": "Gündemde, 2027 bütçesi var.",
+   "sure": 2.32,
+   "metin": "Gündemde, kanun teklifleri var.",
    "sahne": 5
   }
  ],
@@ -102,14 +102,14 @@
   },
   {
    "bas": 43.4,
-   "son": 55.48
+   "son": 55.3
   }
  ],
  "cta": {
-  "bas": 49.1,
+  "bas": 48.92,
   "sure": 4.08,
-  "son": 53.18
+  "son": 53
  },
- "toplam": 55.48,
+ "toplam": 55.3,
  "ses": "/video/bolumler/28-5-22/karisim.mp4"
 }

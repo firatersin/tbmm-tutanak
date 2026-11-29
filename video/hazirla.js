@@ -84,12 +84,12 @@ const ARA = { sahne_ici: 0.25, sahne_sonu: 0.5, takip_oncesi: 0.5, kapanis_sonra
   calistir('disa-aktar.js', anahtar);
   const mp4 = path.join(__dirname, 'cikti', `${anahtar}.mp4`);
   fs.copyFileSync(mp4, path.join(DIZIN, `${anahtar}.mp4`));
-  // YouTube kapağı ve kopyalamaya hazır açıklamalar
+  // Video küçük resmi (isteğe bağlı) ve Sheet'e yazılacak açıklamaların yerel kopyası
   if (bolum.kapak) calistir('gorseller.js', anahtar);
   const so = bolum.sosyal || {};
   fs.writeFileSync(path.join(DIZIN, 'aciklamalar.txt'), [
-    'YOUTUBE BAŞLIĞI', so.youtube_baslik || '', '', 'YOUTUBE AÇIKLAMASI', so.youtube_aciklama || '', '',
-    'YOUTUBE ETİKETLERİ', so.etiketler || '', '', 'INSTAGRAM AÇIKLAMASI', so.instagram_aciklama || '', ''].join('
-'));
+    'MANŞET', so.manset || '', '', 'YOUTUBE BAŞLIĞI', so.youtube_baslik || '', '', 'YOUTUBE AÇIKLAMASI', so.youtube_aciklama || '', '',
+    'YOUTUBE ETİKETLERİ', so.etiketler || '', '', 'INSTAGRAM AÇIKLAMASI', so.instagram_aciklama || '', '',
+    'TIKTOK AÇIKLAMASI', so.tiktok_aciklama || '', ''].join('\n'));
   console.log(`Hazır: ${path.join(DIZIN, `${anahtar}.mp4`)} (müzik: ${path.basename(muzik)})`);
 })().catch(e => { console.error('HATA:', e.message); process.exit(1); });

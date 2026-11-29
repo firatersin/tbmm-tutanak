@@ -108,7 +108,7 @@ Video durmuş gibi hissettirmemeli; bunlar üst sınırdır:
   ],
   "kapak": { "ust": "26 Kasım 2026 · Perşembe", "baslik": "Yoklamada yeter sayı bulunamadı",
              "alt": "46 milletvekili söz aldı, iki araştırma önerisi reddedildi", "gorsel": "yoklama" },
-  "sosyal": { "youtube_baslik": "…", "youtube_aciklama": "…", "instagram_aciklama": "…", "etiketler": "…" }
+  "sosyal": { "manset": "…", "youtube_baslik": "…", "youtube_aciklama": "…", "instagram_aciklama": "…", "tiktok_aciklama": "…", "etiketler": "…" }
 }
 ```
 
@@ -148,17 +148,47 @@ Depo kökünde (`tbmm-tutanak/`), Node için `NODE_PATH` puppeteer-core ve mp4-m
 4. Her bekleyen anahtar için (en eskiden yeniye):
    1. `python video/olgular.py <anahtar>` → `olgular.json`
    2. `olgular.json`'u oku; tutanak özetinden kararları çıkar; bu kılavuza göre `bolum.json`'u yaz.
-   3. Seslendirmeyi üret ve indir (bölüm 5).
-   4. Yerel sunucu: `python -m http.server 8765 --bind 127.0.0.1` (arka planda).
-   5. `node video/hazirla.js <anahtar>` → `video/bolumler/<anahtar>/<anahtar>.mp4`, `kapak.png`, `aciklamalar.txt`
-   6. **Kalite kontrolü** (bölüm 8).
-   7. Drive'a yükle, Sheet'e satır ekle (bölüm 9), `durum.json` yaz, bildir.
+   3. **Kaynak doğrulaması** (bölüm 8a) — seslendirmeden ÖNCE; geçmeyen cümle seslendirilmez.
+   4. Seslendirmeyi üret ve indir (bölüm 5).
+   5. Yerel sunucu: `python -m http.server 8765 --bind 127.0.0.1` (arka planda).
+   6. `node video/hazirla.js <anahtar>` → `video/bolumler/<anahtar>/<anahtar>.mp4`, `kapak.png`, `aciklamalar.txt`
+   7. **Kalite kontrolü** (bölüm 8) ve `python video/dogrula.py <anahtar> --rapor` (son hâl).
+   8. Drive'a yükle, Sheet'e satır ekle (bölüm 9), `durum.json` yaz, bildir.
+
+## 8a. Kaynak doğrulaması (tutanakta olmayan hiçbir şey yayına çıkmaz)
+
+Videodaki her bilgi birimi — her seslendirme cümlesi, her kart, madde, konu özeti, öneri, saat, kapak — bir
+**iddia**dır ve `video/bolumler/<anahtar>/kaynaklar.json`'da kanıtına bağlanır. Kanıt iki türlüdür:
+- `alinti`: tutanaktan ya da TBMM tutanak özetinden **birebir** kopyalanmış parça (en az 12 karakter, kelimesi
+  kelimesine; kısaltma, yeniden yazma yok). İddiayı tek başına taşıyacak kadar uzun seç.
+- `olgu`: `olgular.json` içindeki kodla çıkarılmış değerin yolu (`aciklama_yapan_sayisi`, `gundem_disi[0].parti`,
+  `kapanis.saat` …). `ozet_metni`, `aciklamalar`, `kaynak` olgu olarak kullanılamaz; onlar için alıntı ver.
+- `sayilan`: iddiada sayım varsa ("üç parti") sayılan şeylerin ayrı ayrı alıntıları; adedi kanıta eklenir.
+- `cerceve: true`: bilgi taşımayan bağlaç cümleleri ("Kısaca anlatalım."). Sayı ya da ad içerirse kapıdan geçmez.
+
+**Adımlar**
+1. `python video/dogrula.py <anahtar> --iskelet` → kaynaklar.json iskeleti (iddialar ve boş kanıt alanları).
+2. Her iddianın kanıtını doldur. Kanıt bulunamıyorsa **iddiayı değiştir ya da çıkar**; kanıt uydurma, daha zayıf
+   bir alıntıyla iddiayı "kurtarmaya" çalışma.
+3. `python video/dogrula.py <anahtar>` → **Kapı 1** (iddiadaki her sayı, saat, parti, il, kişi adı, gün/ay ve özel
+   ad kanıtta geçiyor mu) ve **Kapı 2** (her iddianın kanıtı var mı, her alıntı kaynakta birebir var mı). Sosyal
+   metinler ve kapaktaki sayı/adlar da bölümün kanıt havuzunda aranır. Sorun kalmayana dek düzelt.
+4. **Kapı 3 · bağımsız okuyucu:** `video/dogrulama/okuyucu-komutu.md`'deki komutu, `<DIZIN>` doldurularak, **yeni**
+   bir ajana (Agent aracı, general-purpose) ver. Ajan yalnızca `okuyucu-girdi.json`'u görür ve `okuyucu.json`'u
+   yazar; senaryoyu yazan oturumun gerekçelerini görmez. Her turda yeni ajan açılır.
+5. `python video/dogrula.py <anahtar> --rapor` → `dogrulama.md` / `dogrulama.html` (her cümle, alıntısı ve kararı) ve `dogrulama.json`.
+   Okuyucu "kismen" ya da "desteklemiyor" dediyse cümleyi **kaynağın söylediğine daralt** veya çıkar, 1–5'i tekrarla
+   (en çok 2 tur). Hâlâ sorun varsa üretime devam edilir ama Durum **"Kontrol gerekli"** olur.
+6. Seslendirme ancak bu adımdan sonra üretilir. Seslendirmeden sonra metin değişirse doğrulama yeniden çalıştırılır.
+
+**Sonuç kuralı:** Sheet'te Durum "Hazır" yalnızca `dogrulama.json → sonuc` **GEÇTİ** ise yazılır. "Doğrulama"
+sütununa sonuç ve rapor bağlantısı yazılır; rapor Drive'da bölüm klasörüne "Doğrulama · <tarih>" Doc'u olarak yüklenir.
 
 ## 8. Kalite kontrolü (yayından önce zorunlu)
 
 - `node video/disa-aktar.js <anahtar> --kare <her sahnenin ortası ve mühür/geçiş anları>` ile kareleri üret ve
   **bak**: metin taşması, kartın altyazıya değmesi, boş kalan sahne, yanlış parti/isim.
-- Kontrol listesi: video ≤ 59,9 sn · her sayı olgular.json ile aynı · parti adları doğru · yorum içeren kelime yok ·
+- Kontrol listesi: video ≤ 59,9 sn · `dogrula.py --rapor` GEÇTİ · parti adları doğru · yorum içeren kelime yok ·
   altyazı seslendirmeyle aynı · takip çağrısı ve logo görünüyor.
 - Sorun varsa `bolum.json`'u düzelt ve `hazirla.js`'i yeniden çalıştır (seslendirme değişmediyse yeniden üretme).
 
@@ -167,28 +197,40 @@ Depo kökünde (`tbmm-tutanak/`), Node için `NODE_PATH` puppeteer-core ve mp4-m
 `video/ayarlar.json`: Drive klasörü ve Sheet kimlikleri.
 
 **Drive düzeni:** `Meclis Ne Yapıyor/Videolar/<tarih_iso> · <birleşim>. Birleşim/` klasörü her bölüm için açılır;
-içine video (`… · Meclis Ne Yapıyor.mp4`), `YouTube kapağı · <tarih>.png` ve `Açıklamalar · <tarih>` (aciklamalar.txt,
-Google Doc'a dönüşür) yüklenir. Logolar `Meclis Ne Yapıyor/Marka/` klasöründedir.
+içine video (`<YouTube başlığı, "|" yerine "·">.mp4`), video küçük resmi `Küçük resim · <tarih>.png` (kapak.png) ve
+`Doğrulama · <tarih>` (dogrulama.html, text/html olarak; Google Doc'a dönüşür) yüklenir.
+Bölüm açıklamaları ayrı dosyaya **yüklenmez**; yalnızca Sheet sütunlarına yazılır (aciklamalar.txt yerel kopyadır).
+`Meclis Ne Yapıyor/Marka/` klasöründe: logolar, YouTube kanal kapağı (2560×1440, `node video/gorseller.js --kanal`)
+ve kanal profil metinleri ("Kanal açıklamaları · Meclis Ne Yapıyor" Doc'u). Bunlar bölüm başına değişmez.
 
-**Sheet sütunları** (`Bölümler` sekmesi, her bölüm bir satır):
+**Sheet sütunları** (`Bölümler` sekmesi, her bölüm bir satır, A–Q sırasıyla 17 sütun):
 
 | Sütun | İçerik |
 |---|---|
 | Tarih | 2026-11-26 |
 | Birleşim | 28. Dönem 5. Yıl 22. Birleşim |
-| Durum | Hazır / Kontrol gerekli / Hata |
+| Durum | Hazır (yalnızca doğrulama GEÇTİ ise) / Kontrol gerekli / Hata |
 | Video | Drive'daki MP4 bağlantısı |
 | Süre (sn) | 59.4 |
 | Seslendirme metni | tüm parçalar + takip çağrısı |
 | ElevenLabs | bölümün flow bağlantısı |
-| YouTube başlığı | ≤ 100 karakter, olgusal; tarih sonda: "… \| 26 Kasım 2026" |
-| YouTube açıklaması | 1 cümle giriş, 4–6 madde, kaynak satırı, site bağlantısı, 3–5 hashtag |
-| Instagram açıklaması | 3–4 cümlelik özet, kaynak, 5–7 hashtag; emoji yok |
-| Etiketler | virgülle ayrılmış YouTube etiketleri |
+| YouTube başlığı | `<manşet> \| <gün ay yıl> · <n>. Birleşim`, ≤ 100 karakter |
+| YouTube açıklaması | manşet cümlesi, 1 cümle giriş, 4–6 madde, kaynak satırı, site bağlantısı, 3–5 hashtag |
+| Instagram açıklaması | 1. satır manşet, 2. satır tarih · birleşim; sonra 3–4 cümlelik özet, kaynak, 5–7 hashtag; emoji yok |
+| TikTok açıklaması | 1. satır manşet, 2. satır tarih · birleşim; sonra 2–3 kısa cümle, en önemli olgu başta, 4–6 hashtag; emoji yok |
+| YouTube etiketleri | virgülle ayrılmış YouTube etiketleri |
 | TBMM kaynağı | tutanak bağlantısı |
 | Notlar | eşleşmeyen kişiler, ham/tam durumu, kalite kontrol notları |
 | Üretildi | ISO tarih-saat |
-| Klasör (video, kapak, açıklamalar) | bölüm klasörünün Drive bağlantısı |
+| Klasör (video, kapak) | bölüm klasörünün Drive bağlantısı |
+| Doğrulama | "GEÇTİ · 48 iddia" ya da "SORUN · 2/48: <id'ler>" + rapor Doc bağlantısı |
+
+**Manşet (`sosyal.manset`):** her başlık ve açıklama günün manşetiyle başlar. Manşet o birleşimden öne çıkan **tek**
+bir şeyi söyler: günün en önemli olayı/kararı ("Helikopter kazası araştırması oylanırken yeter sayı bulunamadı"),
+en çok konuşulan konu ya da çarpıcı bir **birebir alıntı** (tırnak içinde, kelimesi kelimesine; açıklamada kimin
+söylediği il ve partisiyle yazılır). ≤ 65 karakter, cümle düzeninde, yorum ve tıklama tuzağı yok; hakaret, sataşma ya
+da kişiyi hedef alan alıntı seçilmez; alıntı seçiliyorsa günden güne farklı partilerden gelmesine dikkat edilir.
+Manşet de bir iddiadır: `kaynaklar.json`'da `manset` kaydıyla doğrulanır.
 
 **Sosyal metin kuralları:** "tarafsız", "taraf tutmadan" gibi kendini anlatan ifadeler yazılmaz; başlıkta yorum ve tıklama tuzağı yok; en önemli olgu başta ("yeter sayı bulunamadı",
 "X kanun teklifi kabul edildi"). Açıklamada partiler eşit, kaynak satırı zorunlu. Hashtag'ler: `#TBMM #Meclis

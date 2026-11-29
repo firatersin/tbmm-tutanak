@@ -32,3 +32,6 @@ video/bolumler/*/*.wav
 video/ses/*
 video/muzik/*.mp3
 video/ayarlar.json
+
+# Drive bağlantıları içerir; yalnızca yerel (Sheet'te zaten var)
+video/bolumler/*/durum.json
