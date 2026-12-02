@@ -4,6 +4,6 @@
   "description": "Meclis Ne Yapıyor özet videosu üretim araçları (bkz. PLAYBOOK.md)",
   "dependencies": {
     "mp4-muxer": "5.2.1",
-    "puppeteer-core": "24.24.0"
+    "puppeteer-core": "25.19.0"
   }
 }
