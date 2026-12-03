@@ -2143,15 +2143,29 @@
  "28-5-23": {
   "donem": 28,
   "dosyalar": [
-   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/23/Ham/09fbb28b-6aa4-40ca-86d7-03a7515ba510.html",
-   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/23/Ham/0b15416e-6841-4604-b3f6-4bcfe7e00778.pdf",
-   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/23/Ham/bd6cb2c1-3b62-45ef-9c06-6f8cb14f63d3.docx"
+   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/23/Ham/4194b4a5-c744-4837-8cf5-0753c8909758.pdf",
+   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/23/Ham/99f107b5-5a5b-4085-86bc-04ffbddfb041.docx",
+   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/23/Ham/fa718a6b-2b19-4b54-945c-72923472be44.html"
   ],
   "durum": "Ham",
   "id": "36cbf127-9221-4ebd-9a1e-01a2319317a5",
   "oylama_urls": [],
-  "ozet_url": null,
+  "ozet_url": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/23/Ozet/422551d4-e643-4811-a98f-0744f21dd9cf.html",
   "tarih": "01 Aralık 2026 Salı",
+  "yil": 5
+ },
+ "28-5-24": {
+  "donem": 28,
+  "dosyalar": [
+   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/24/Ham/a0c78b40-c9c1-48d0-a7f8-491731c05410.docx",
+   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/24/Ham/a1075baf-2572-40e6-a05a-2a4482cf7564.pdf",
+   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/24/Ham/e1fe7f21-9741-4cd3-8f52-4c236d3a3349.html"
+  ],
+  "durum": "Ham",
+  "id": "a4e4932a-570e-4714-a983-01a23685672c",
+  "oylama_urls": [],
+  "ozet_url": null,
+  "tarih": "02 Aralık 2026 Çarşamba",
   "yil": 5
  },
  "28-5-3": {
