@@ -2184,6 +2184,20 @@
   "tarih": "03 Aralık 2026 Perşembe",
   "yil": 5
  },
+ "28-5-26": {
+  "donem": 28,
+  "dosyalar": [
+   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/26/Ham/38268dd9-8b19-4955-8941-b8a26b74e02f.docx",
+   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/26/Ham/c87fb309-cd3e-4e9e-9c2b-f1d6c9dbab02.html",
+   "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/26/Ham/e78f63e1-fada-40f3-9363-b84a6db043f3.pdf"
+  ],
+  "durum": "Ham",
+  "id": "9a570bcc-5f2f-4d86-9b64-01a24faa7b3b",
+  "oylama_urls": [],
+  "ozet_url": null,
+  "tarih": "07 Aralık 2026 Pazartesi",
+  "yil": 5
+ },
  "28-5-3": {
   "donem": 28,
   "dosyalar": [
