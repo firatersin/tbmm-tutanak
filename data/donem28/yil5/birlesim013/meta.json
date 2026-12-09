@@ -5,19 +5,19 @@
   "birlesim": 13,
   "id": "f8473b71-3532-472f-9ac8-01a1a657e865",
   "tarih": "04 Kasım 2026 Çarşamba",
-  "durum": "Ham",
+  "durum": "Tam",
   "kaynaklar": {
-    "metin_html": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Ham/45a28025-0ddf-4d1a-95ec-0535921afeac.html",
-    "pdf": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Ham/c8f1b679-2fb9-4516-9800-78d82d8859d7.pdf",
-    "docx": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Ham/6c93f6a3-e9f4-44a3-8f62-c0dc6b3aeea7.docx",
+    "metin_html": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Tam/aaca57db-efe7-4a8c-8ce5-58224d071402.html",
+    "pdf": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Tam/3ad55cfb-3659-4905-875e-ee916832a2ec.pdf",
+    "docx": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Tam/41d6b9be-b0de-424d-9a2e-09d1fffb36e5.docx",
     "ozet": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Ozet/529611f0-394e-4797-88f8-bb7bd01ff5f3.html",
     "oylama": [],
     "tumu": [
-      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Ham/45a28025-0ddf-4d1a-95ec-0535921afeac.html",
-      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Ham/6c93f6a3-e9f4-44a3-8f62-c0dc6b3aeea7.docx",
-      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Ham/c8f1b679-2fb9-4516-9800-78d82d8859d7.pdf"
+      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Tam/3ad55cfb-3659-4905-875e-ee916832a2ec.pdf",
+      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Tam/41d6b9be-b0de-424d-9a2e-09d1fffb36e5.docx",
+      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/13/Tam/aaca57db-efe7-4a8c-8ce5-58224d071402.html"
     ]
   },
   "oylama_sayisi": 0,
-  "indirildi": "2026-11-05T16:56:17+03:00"
+  "indirildi": "2026-12-09T23:37:43+03:00"
 }
