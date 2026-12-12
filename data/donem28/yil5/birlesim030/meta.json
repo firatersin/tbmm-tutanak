@@ -10,7 +10,7 @@
     "metin_html": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/30/Ham/75f7b1f9-34a3-4a06-9b81-f00c2f5eef59.html",
     "pdf": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/30/Ham/96c4123e-1e60-4d7f-9b0c-bfea2e73b543.pdf",
     "docx": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/30/Ham/75951ee4-4b1d-4b76-9365-8855ad821306.docx",
-    "ozet": null,
+    "ozet": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/30/Ozet/7188902c-55da-41fa-8970-07afe46a9e9c.html",
     "oylama": [],
     "tumu": [
       "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/30/Ham/75951ee4-4b1d-4b76-9365-8855ad821306.docx",
@@ -19,5 +19,5 @@
     ]
   },
   "oylama_sayisi": 0,
-  "indirildi": "2026-12-12T02:16:14+03:00"
+  "indirildi": "2026-12-13T00:58:16+03:00"
 }
