@@ -1,0 +1,23 @@
+{
+  "key": "28-5-34",
+  "donem": 28,
+  "yil": 5,
+  "birlesim": 34,
+  "id": "05c7a2ff-fb1f-4175-8d03-01a278d8a7d3",
+  "tarih": "15 Aralık 2026 Salı",
+  "durum": "Ham",
+  "kaynaklar": {
+    "metin_html": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/34/Ham/57ac6f4d-3b88-4931-8550-23d7b06c6ed3.html",
+    "pdf": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/34/Ham/34047290-5fcf-432f-a46b-7eb6b9f7b69a.pdf",
+    "docx": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/34/Ham/0203834d-46a1-4dd5-8af5-84fbbd457513.docx",
+    "ozet": null,
+    "oylama": [],
+    "tumu": [
+      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/34/Ham/0203834d-46a1-4dd5-8af5-84fbbd457513.docx",
+      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/34/Ham/34047290-5fcf-432f-a46b-7eb6b9f7b69a.pdf",
+      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/34/Ham/57ac6f4d-3b88-4931-8550-23d7b06c6ed3.html"
+    ]
+  },
+  "oylama_sayisi": 0,
+  "indirildi": "2026-12-16T05:12:01+03:00"
+}
