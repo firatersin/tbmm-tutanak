@@ -5,19 +5,20 @@
   "birlesim": 11,
   "id": "391a2da5-79ee-47b1-a017-01a17d4b14a6",
   "tarih": "27 Ekim 2026 Salı",
-  "durum": "Tam",
+  "durum": "Basılmış",
   "kaynaklar": {
     "metin_html": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/11/Tam/47d5b26e-3ecf-47fb-9977-ed99f497d8ed.html",
-    "pdf": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/11/Tam/6c20feea-e6b1-4190-89a0-e35dab507d28.pdf",
+    "pdf": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/11/Basilmis/8d92b3a9-6b3b-44bd-a3ff-3d56bf0193a9.pdf",
     "docx": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/11/Tam/5ceb1527-fe90-46b5-ab4c-02224a50e77f.docx",
     "ozet": "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/11/Ozet/937c384e-6274-4973-b472-802758057565.html",
     "oylama": [],
     "tumu": [
+      "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/11/Basilmis/8d92b3a9-6b3b-44bd-a3ff-3d56bf0193a9.pdf",
       "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/11/Tam/47d5b26e-3ecf-47fb-9977-ed99f497d8ed.html",
       "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/11/Tam/5ceb1527-fe90-46b5-ab4c-02224a50e77f.docx",
       "https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak/28/5/11/Tam/6c20feea-e6b1-4190-89a0-e35dab507d28.pdf"
     ]
   },
   "oylama_sayisi": 0,
-  "indirildi": "2026-11-26T19:19:46+03:00"
+  "indirildi": "2026-12-22T01:30:18+03:00"
 }
